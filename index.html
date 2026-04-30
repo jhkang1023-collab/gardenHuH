@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026학년도 1학기 세계지리 수행평가 안내 (학생용)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0a1f44;
+    --ink-soft: #1e3a6b;
+    --paper: #ffffff;
+    --paper-2: #f1f5fb;
+    --paper-3: #e3edf9;
+    --accent: #2563eb;
+    --accent-deep: #1e40af;
+    --accent-2: #0891b2;
+    --muted: #5a6987;
+    --line: #c7d4e8;
+    --soft: rgba(10, 31, 68, 0.08);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.7;
+    font-weight: 400;
+    font-feature-settings: 'ss06' on;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    word-break: keep-all;
+  }
+
+  .container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 60px 40px 100px;
+  }
+
+  /* ===== Hero ===== */
+  .hero {
+    border-top: 4px solid var(--accent-deep);
+    border-bottom: 1px solid var(--line);
+    padding: 36px 0 44px;
+    margin-bottom: 56px;
+    position: relative;
+  }
+
+  .hero-meta {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-deep);
+    margin-bottom: 28px;
+    font-weight: 500;
+  }
+
+  .hero-title {
+    font-family: 'Nanum Myeongjo', 'Pretendard', serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 18px;
+    color: var(--ink);
+  }
+
+  .hero-title .accent { color: var(--accent); }
+
+  .hero-sub {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 680px;
+    line-height: 1.75;
+    font-weight: 400;
+  }
+
+  .hero-teacher {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px dashed var(--line);
+    font-size: 14px;
+    color: var(--ink-soft);
+    letter-spacing: 0.02em;
+  }
+
+  .hero-teacher b {
+    font-weight: 700;
+    color: var(--accent-deep);
+  }
+
+  .hero-tag {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    background: var(--accent);
+    color: var(--paper);
+    padding: 5px 11px;
+    margin-bottom: 24px;
+    border-radius: 2px;
+  }
+
+  /* ===== Section ===== */
+  section { margin-bottom: 64px; }
+
+  .section-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 14px;
+    color: var(--ink);
+  }
+
+  .section-desc {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 28px;
+    margin-top: 12px;
+  }
+
+  /* ===== Info grid ===== */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .info-cell {
+    padding: 22px 26px;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .info-cell:nth-child(2n) { border-right: none; }
+  .info-cell:nth-last-child(-n+2) { border-bottom: none; }
+
+  .info-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .info-value {
+    font-size: 15px;
+    font-weight: 500;
+  }
+
+  /* ===== Timeline ===== */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .step {
+    padding: 26px 24px;
+    border-right: 1px solid var(--line);
+    position: relative;
+    background: var(--paper-2);
+  }
+  .step:last-child { border-right: none; }
+
+  .step-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+
+  .step-title {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+
+  .step-desc {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  /* ===== Slide guide ===== */
+  .slide-list {
+    border-top: 2px solid var(--ink);
+  }
+
+  .slide {
+    border-bottom: 1px solid var(--line);
+    padding: 26px 0;
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 28px;
+    align-items: start;
+  }
+
+  .slide-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+    padding-top: 4px;
+  }
+
+  .slide-num .big {
+    display: block;
+    font-size: 32px;
+    color: var(--ink);
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .slide-content h3 {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+    color: var(--ink);
+  }
+
+  .slide-content .role {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    padding: 3px 8px;
+    background: var(--soft);
+    color: var(--ink);
+    margin-bottom: 12px;
+    margin-right: 6px;
+  }
+
+  .slide-content .role.deep {
+    background: var(--accent);
+    color: var(--paper);
+  }
+
+  .slide-content ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .slide-content ul li {
+    padding-left: 18px;
+    position: relative;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .slide-content ul li::before {
+    content: '─';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+
+  .slide-content .tip {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: var(--paper-2);
+    border-left: 3px solid var(--accent-2);
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .slide-content .tip strong {
+    color: var(--accent-2);
+    font-weight: 700;
+  }
+
+  /* ===== Differentiation box ===== */
+  .diff-box {
+    background: linear-gradient(135deg, var(--ink) 0%, var(--ink-soft) 100%);
+    color: var(--paper);
+    padding: 36px 40px;
+    border-radius: 4px;
+    position: relative;
+  }
+
+  .diff-box::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    width: 40px;
+    height: 40px;
+    border-top: 3px solid var(--accent);
+    border-left: 3px solid var(--accent);
+  }
+
+  .diff-box h3 {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+    color: var(--paper);
+  }
+
+  .diff-box p {
+    font-size: 14.5px;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .diff-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 20px;
+  }
+
+  .diff-card {
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.04);
+    padding: 20px 22px;
+    border-radius: 4px;
+  }
+
+  .diff-card h4 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: #93c5fd;
+    margin-bottom: 10px;
+  }
+
+  .diff-card .label {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--paper);
+    margin-bottom: 10px;
+  }
+
+  .diff-card ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .diff-card ul li {
+    padding-left: 14px;
+    position: relative;
+    font-size: 13.5px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .diff-card ul li::before {
+    content: '·';
+    position: absolute;
+    left: 4px;
+  }
+
+  .version-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: #93c5fd;
+    margin-top: 28px;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+  }
+
+  .version-tag:first-of-type {
+    margin-top: 8px;
+  }
+
+  .version-note {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.8;
+    margin-bottom: 18px;
+    margin-top: 0;
+  }
+
+  .version-note b {
+    color: var(--paper);
+  }
+
+  .version-callout {
+    margin-top: 18px;
+    padding: 12px 16px;
+    background: rgba(37, 99, 235, 0.10);
+    border-left: 2px solid var(--accent);
+    font-size: 13px;
+    color: rgba(246, 241, 231, 0.85);
+    line-height: 1.7;
+  }
+
+  .version-callout strong {
+    color: var(--accent);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    margin-right: 6px;
+  }
+
+  /* ===== Record (세특) ===== */
+  .record-principle {
+    background: var(--paper-2);
+    padding: 28px 32px;
+    margin-bottom: 36px;
+    border-top: 3px solid var(--accent-2);
+    border-radius: 4px;
+  }
+
+  .record-principle h3 {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 18px;
+    color: var(--ink);
+  }
+
+  .principle-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .principle-card {
+    border-left: 2px solid var(--accent-2);
+    padding-left: 16px;
+  }
+
+  .principle-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--accent-2);
+    margin-bottom: 4px;
+  }
+
+  .principle-label {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+
+  .principle-desc {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .principle-desc b {
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .sub-title {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    margin-top: 36px;
+    margin-bottom: 8px;
+    padding-left: 12px;
+    border-left: 4px solid var(--ink);
+  }
+
+  .sub-desc {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 20px;
+    line-height: 1.65;
+  }
+
+  .record-example {
+    border: 1px solid var(--line);
+    margin-bottom: 16px;
+  }
+
+  .record-tag {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 8px 16px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+  }
+
+  .record-text {
+    padding: 20px 24px;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--ink);
+    background: var(--paper-2);
+  }
+
+  .record-text b {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  /* 양식 */
+  .record-form {
+    border: 1px solid var(--line);
+    background: var(--paper);
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    border-bottom: 1px solid var(--soft);
+    min-height: 56px;
+  }
+
+  .form-row:last-child {
+    border-bottom: none;
+  }
+
+  .form-row-tall {
+    min-height: 80px;
+  }
+
+  .form-label {
+    background: var(--paper-2);
+    padding: 14px 18px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--ink);
+    border-right: 1px solid var(--soft);
+    line-height: 1.55;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .form-num {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--accent);
+    font-weight: 700;
+    margin-right: 6px;
+  }
+
+  .form-hint {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 400;
+    margin-top: 4px;
+  }
+
+  .form-input {
+    padding: 14px 18px;
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.65;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+  }
+
+  .record-meta {
+    margin-top: 24px;
+    padding: 14px 18px;
+    border: 1px dashed var(--accent-2);
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 1.7;
+    background: rgba(8, 145, 178, 0.06);
+  }
+
+  .record-meta strong {
+    color: var(--accent-2);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    margin-right: 6px;
+  }
+
+  /* ===== Rubric ===== */
+  .rubric {
+    border: 1px solid var(--line);
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 14px;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .rubric th {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: -0.01em;
+  }
+
+  .rubric td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--soft);
+    border-right: 1px solid var(--soft);
+    vertical-align: top;
+    line-height: 1.7;
+  }
+
+  .rubric tr:nth-child(even) td {
+    background: var(--paper-2);
+  }
+
+  .rubric tr:last-child td { border-bottom: none; }
+  .rubric td:last-child { border-right: none; }
+
+  .rubric .score {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+    color: var(--accent);
+    text-align: center;
+    width: 80px;
+    font-size: 16px;
+  }
+
+  .rubric .area {
+    font-weight: 600;
+    width: 200px;
+    color: var(--ink);
+  }
+
+  /* ===== Checklist ===== */
+  .checklist {
+    background: var(--paper-2);
+    padding: 28px 32px;
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+  }
+
+  .checklist h3 {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 16px;
+    color: var(--ink);
+  }
+
+  .checklist ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .checklist ul li {
+    padding-left: 28px;
+    position: relative;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: var(--ink);
+  }
+
+  .checklist ul li::before {
+    content: '☐';
+    position: absolute;
+    left: 0;
+    font-size: 16px;
+    color: var(--accent);
+  }
+
+  /* ===== Footer ===== */
+  .footer {
+    margin-top: 80px;
+    padding-top: 28px;
+    border-top: 1px solid var(--ink);
+    text-align: center;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+    color: var(--ink-soft);
+  }
+
+  .footer span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+  }
+
+  /* ===== TOC (Sticky Sidebar) ===== */
+  .toc-wrapper {
+    position: fixed;
+    top: 80px;
+    right: max(20px, calc((100vw - 980px) / 2 - 220px));
+    width: 200px;
+    z-index: 50;
+    transition: opacity 0.3s ease;
+  }
+
+  .toc-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--accent-deep);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+    font-weight: 600;
+  }
+
+  .toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .toc-list li {
+    margin-bottom: 4px;
+  }
+
+  .toc-list a {
+    display: block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 5px 10px;
+    border-left: 2px solid transparent;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+    border-radius: 0 3px 3px 0;
+  }
+
+  .toc-list a:hover {
+    color: var(--accent-deep);
+    background: var(--paper-2);
+    border-left-color: var(--accent);
+  }
+
+  .toc-list a.active {
+    color: var(--accent-deep);
+    border-left-color: var(--accent);
+    font-weight: 600;
+    background: var(--paper-2);
+  }
+
+  .toc-list a .toc-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--accent);
+    margin-right: 6px;
+    font-weight: 500;
+  }
+
+  .toc-divider {
+    height: 1px;
+    background: var(--line);
+    margin: 10px 6px;
+  }
+
+  /* TOC 모바일/좁은 화면에서 숨김 */
+  @media (max-width: 1340px) {
+    .toc-wrapper { display: none; }
+  }
+
+  /* 인쇄 시 TOC 숨김 */
+  @media print {
+    .toc-wrapper { display: none; }
+  }
+
+  /* 앵커 링크로 점프 시 헤더 가림 방지 */
+  section[id] {
+    scroll-margin-top: 30px;
+  }
+
+  /* ===== Schedule (수행평가 일정) ===== */
+  .schedule-section {
+    margin-bottom: 48px;
+  }
+
+  .schedule-section .section-title {
+    font-size: 22px;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+  }
+
+  /* 핵심 3단계 흐름 — 가로 카드 */
+  .schedule-flow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .flow-step {
+    padding: 14px 16px;
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    border-left: 3px solid var(--line);
+  }
+
+  .flow-step.active {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.06) 0%, rgba(8, 145, 178, 0.04) 100%);
+    border-left-color: var(--accent);
+  }
+
+  .flow-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.05em;
+    color: var(--accent-deep);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .flow-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    margin-bottom: 2px;
+  }
+
+  .flow-detail {
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+
+  /* 반별 발표 일정 — 가로형 컴팩트 카드 */
+  .schedule-classes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .class-card {
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    overflow: hidden;
+    background: var(--paper);
+    display: grid;
+    grid-template-columns: 100px 1fr 2fr;
+    align-items: stretch;
+  }
+
+  .class-header {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+  }
+
+  .class-name {
+    font-family: 'Pretendard', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .class-count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: #93c5fd;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+
+  .class-meta {
+    padding: 10px 14px;
+    background: var(--paper-2);
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    border-right: 1px solid var(--line);
+  }
+
+  .class-sessions {
+    padding: 8px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    align-items: center;
+  }
+
+  .session-pill {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+
+  .session-pill .session-date {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--ink-soft);
+    font-weight: 500;
+  }
+
+  .session-pill .session-period {
+    color: var(--accent-deep);
+    font-weight: 700;
+    font-size: 11.5px;
+  }
+
+  /* 일정 안내 푸터 */
+  .schedule-note {
+    margin-top: 12px;
+    padding: 8px 14px;
+    background: var(--paper-2);
+    border-left: 3px solid var(--accent-2);
+    font-size: 12px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .schedule-note strong {
+    color: var(--accent-2);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    margin-right: 6px;
+  }
+
+  /* 모바일 반응형 */
+  @media (max-width: 720px) {
+    .schedule-flow {
+      grid-template-columns: 1fr;
+    }
+    .class-card {
+      grid-template-columns: 1fr;
+    }
+    .class-meta {
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+    }
+  }
+
+  /* ===== Print ===== */
+  @media print {
+    body { background: white; }
+    .container { 
+      padding: 0; 
+      max-width: 100%; 
+      margin: 0 auto;
+    }
+    .hero {
+      margin-bottom: 32px;
+      padding: 28px 0 32px;
+    }
+    .hero-title {
+      font-size: 32px;
+    }
+    .hero-teacher {
+      margin-top: 18px;
+      padding-top: 14px;
+    }
+    section { 
+      margin-bottom: 32px;
+    }
+    .slide { 
+      page-break-inside: avoid;
+    }
+    .diff-box {
+      page-break-inside: avoid;
+    }
+    .record-form {
+      page-break-inside: avoid;
+    }
+    .info-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, 1fr) !important;
+      page-break-inside: avoid;
+    }
+    .timeline {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      page-break-inside: avoid;
+    }
+    .principle-grid {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+    }
+    .diff-grid {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+    }
+    .form-row {
+      display: grid !important;
+      grid-template-columns: 280px 1fr !important;
+    }
+    .toc-wrapper { display: none !important; }
+  }
+
+  @media (max-width: 720px) {
+    .container { padding: 30px 20px 60px; }
+    .info-grid { grid-template-columns: 1fr; }
+    .info-cell { border-right: none !important; }
+    .timeline { grid-template-columns: 1fr; }
+    .step { border-right: none; border-bottom: 1px solid var(--ink); }
+    .step:last-child { border-bottom: none; }
+    .slide { grid-template-columns: 1fr; gap: 8px; }
+    .diff-grid { grid-template-columns: 1fr; }
+    .principle-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .form-label { border-right: none; border-bottom: 1px solid var(--soft); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Sticky TOC -->
+<aside class="toc-wrapper" aria-label="목차">
+  <div class="toc-title">목차</div>
+  <ul class="toc-list">
+    <li><a href="#schedule"><span class="toc-num">📅</span>일정</a></li>
+    <li><a href="#overview"><span class="toc-num">01</span>개요</a></li>
+    <li><a href="#process"><span class="toc-num">02</span>절차</a></li>
+    <li><a href="#topic"><span class="toc-num">03</span>주제 가이드</a></li>
+    <li><a href="#slides"><span class="toc-num">04</span>슬라이드 구성</a></li>
+    <li><a href="#roles"><span class="toc-num">05</span>역할 분담</a></li>
+    <li><a href="#record"><span class="toc-num">5+</span>자기 정리</a></li>
+    <li><a href="#rubric"><span class="toc-num">06</span>채점</a></li>
+    <li><a href="#check"><span class="toc-num">07</span>체크리스트</a></li>
+  </ul>
+</aside>
+
+<div class="container">
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-meta">
+      <span>2026 · 1학기 · 3학년</span>
+      <span>세계지리</span>
+    </div>
+    <span class="hero-tag">FOR STUDENTS · PERFORMANCE TASK · 25 PTS</span>
+    <h1 class="hero-title">
+      공간 데이터로 보는<br>
+      <span class="accent">글로벌 다이내믹스</span>
+    </h1>
+    <p class="hero-sub">
+      세계 지역에서 발생하는 사회·경제·환경 쟁점을 통계와 공간 데이터로 분석하고,
+      해당 지역의 산업·인구·사회 구조와 연결하여 발표하는 2인 1조 탐구 프로젝트입니다.
+    </p>
+    <div class="hero-teacher">담당교사 &nbsp;<b>허정원</b> T</div>
+  </header>
+
+  <!-- 수행평가 일정 -->
+  <section class="schedule-section" id="schedule">
+    <div class="section-num">📅 / 일정</div>
+    <h2 class="section-title">수행평가 진행 일정</h2>
+
+    <!-- 핵심 흐름 -->
+    <div class="schedule-flow">
+      <div class="flow-step">
+        <div class="flow-date">5 · 06 (화)</div>
+        <div class="flow-title">수행평가 안내</div>
+        <div class="flow-detail">팀 구성 시작</div>
+      </div>
+      <div class="flow-step active">
+        <div class="flow-date">5 · 15 (금) 13:30</div>
+        <div class="flow-title">발표 자료 제출 마감</div>
+        <div class="flow-detail">구글 공유드라이브 업로드<br>(주소는 추후 공지)</div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-date">5 · 18 ~ 21</div>
+        <div class="flow-title">발표 진행</div>
+        <div class="flow-detail">차시당 3팀 발표</div>
+      </div>
+    </div>
+
+    <!-- 반별 발표 일정 -->
+    <div class="schedule-classes">
+
+      <div class="class-card">
+        <div class="class-header">
+          <div class="class-name">1반</div>
+          <div class="class-count">17명 · 3차시</div>
+        </div>
+        <div class="class-meta">2·3인 1조 또는 개인 (8~9팀)</div>
+        <div class="class-sessions">
+          <span class="session-pill"><span class="session-date">5/19 (화)</span><span class="session-period">2교시</span></span>
+          <span class="session-pill"><span class="session-date">5/20 (수)</span><span class="session-period">2교시</span></span>
+          <span class="session-pill"><span class="session-date">5/21 (목)</span><span class="session-period">4교시</span></span>
+        </div>
+      </div>
+
+      <div class="class-card">
+        <div class="class-header">
+          <div class="class-name">3반</div>
+          <div class="class-count">19명 · 4차시</div>
+        </div>
+        <div class="class-meta">2·3인 1조 또는 개인 (9~10팀)</div>
+        <div class="class-sessions">
+          <span class="session-pill"><span class="session-date">5/18 (월)</span><span class="session-period">3교시</span></span>
+          <span class="session-pill"><span class="session-date">5/19 (화)</span><span class="session-period">4교시</span></span>
+          <span class="session-pill"><span class="session-date">5/20 (수)</span><span class="session-period">3교시</span></span>
+          <span class="session-pill"><span class="session-date">5/21 (목)</span><span class="session-period">1교시</span></span>
+        </div>
+      </div>
+
+      <div class="class-card">
+        <div class="class-header">
+          <div class="class-name">6반</div>
+          <div class="class-count">24명 · 4차시</div>
+        </div>
+        <div class="class-meta">2인 1조 (12팀)</div>
+        <div class="class-sessions">
+          <span class="session-pill"><span class="session-date">5/18 (월)</span><span class="session-period">5교시</span></span>
+          <span class="session-pill"><span class="session-date">5/19 (화)</span><span class="session-period">6교시</span></span>
+          <span class="session-pill"><span class="session-date">5/20 (수)</span><span class="session-period">6교시</span></span>
+          <span class="session-pill"><span class="session-date">5/21 (목)</span><span class="session-period">2교시</span></span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="schedule-note">
+      <strong>참고</strong>5월 22일은 졸업앨범 촬영으로 발표가 진행되지 않습니다.
+    </div>
+  </section>
+
+  <!-- 1. 개요 -->
+  <section id="overview">
+    <div class="section-num">01 / 개요</div>
+    <h2 class="section-title">수행 한눈에 보기</h2>
+    <div class="info-grid">
+      <div class="info-cell">
+        <div class="info-label">Format</div>
+        <div class="info-value">2인 1조 팀 발표</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-label">Time</div>
+        <div class="info-value">팀당 15분 (발표 12분 + 질의 3분)</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-label">Slides</div>
+        <div class="info-value">10 ~ 12장 (12장 권장)</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-label">Submit</div>
+        <div class="info-value">발표 1주일 전 자료 사전 제출</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-label">Score</div>
+        <div class="info-value">총 25점 · 5개 평가요소 × 5점</div>
+      </div>
+      <div class="info-cell">
+        <div class="info-label">Theme</div>
+        <div class="info-value">지역지리 + 쟁점 중심 탐구</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 절차 -->
+  <section id="process">
+    <div class="section-num">02 / 절차</div>
+    <h2 class="section-title">진행 단계</h2>
+    <div class="timeline">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-title">주제 제안</div>
+        <div class="step-desc">팀이 자유롭게 <b>지역 + 쟁점</b>을 제안하고, 교사 승인 후 확정합니다. (지역 중복 불가)</div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-title">자료 사전 제출</div>
+        <div class="step-desc">발표 <b>1주일 전</b>까지 PPT/PDF 자료를 모든 팀이 동시에 제출합니다.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-title">발표 및 질의</div>
+        <div class="step-desc">한 차시 <b>3팀</b> 발표. 발표 후 청중·교사 질의응답으로 토론을 진행합니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 주제 가이드 -->
+  <section id="topic">
+    <div class="section-num">03 / 주제</div>
+    <h2 class="section-title">지역 + 쟁점 선정 가이드</h2>
+    <p class="section-desc">
+      "어떤 지역에서 / 어떤 쟁점이 / 왜 그 지역에 집중되는가"의 구조로 주제를 잡습니다.
+      쟁점은 <b>경제 세계화 · 환경 문제 · 평화와 정의</b> 중 최소 하나의 성취기준과 연결되어야 합니다.
+    </p>
+
+    <table class="rubric">
+      <thead>
+        <tr>
+          <th style="width: 25%;">쟁점 영역</th>
+          <th>지역 + 쟁점 예시</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="area">경제 세계화 / 산업 재편</td>
+          <td>동남아시아의 글로벌 공급망 재편 · 사하라 이남 아프리카의 자원 의존형 경제 · 라틴아메리카의 농업 수출 구조</td>
+        </tr>
+        <tr>
+          <td class="area">환경 / 기후 문제</td>
+          <td>중앙아시아 아랄해의 사막화 · 인도네시아 열대우림 파괴와 팜유 산업 · 사헬 지대의 가뭄과 식량 위기</td>
+        </tr>
+        <tr>
+          <td class="area">인구 / 사회 문제</td>
+          <td>유럽의 저출산·고령화와 이민 정책 · 중동의 청년 실업과 정치 불안 · 동아시아의 도시 집중과 지방 소멸</td>
+        </tr>
+        <tr>
+          <td class="area">평화 / 정의 이슈</td>
+          <td>동유럽의 분쟁과 난민 이동 · 서아프리카 분쟁광물과 글로벌 산업 · 남중국해 영해 갈등</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 4. 슬라이드 가이드 -->
+  <section id="slides">
+    <div class="section-num">04 / 핵심</div>
+    <h2 class="section-title">슬라이드별 필수 구성</h2>
+    <p class="section-desc">
+      <span style="background: var(--soft); padding: 2px 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px;">공통</span>
+      슬라이드는 모든 팀이 반드시 포함해야 하며,
+      <span style="background: var(--accent); color: var(--paper); padding: 2px 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px;">심화</span>
+      슬라이드는 학생부 비중이 큰 학생이 담당해 깊이 있는 분석을 보여주는 부분입니다.
+    </p>
+
+    <div class="slide-list">
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">01</span>표지</div>
+        <div class="slide-content">
+          <h3>제목 슬라이드</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>탐구 제목 (지역 + 쟁점이 드러나도록 / 부제목 권장)</li>
+            <li>2인 발표자 이름 · 학번 · 역할 분담</li>
+            <li>핵심 키워드 3개 (예: #자원의저주 #사하라이남 #산업구조전환)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">02</span>도입</div>
+        <div class="slide-content">
+          <h3>왜 이 지역, 왜 이 쟁점인가</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>최근 뉴스 헤드라인 또는 대표 이미지 1컷 (출처 명시)</li>
+            <li>탐구 질문 1문장: "왜 ○○ 지역에서 ××가 집중되는가?"</li>
+            <li>이 쟁점이 세계지리적으로 중요한 이유 (2~3줄)</li>
+          </ul>
+          <div class="tip"><strong>TIP</strong> &nbsp;첫 슬라이드에서 청중의 호기심을 잡지 못하면 뒤가 힘들어집니다. 한 장의 사진과 한 문장으로 승부.</div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">03</span>위치+분포</div>
+        <div class="slide-content">
+          <h3>지역 개관과 쟁점의 공간적 분포</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>좌측: 세계지도 위 해당 지역 표시 (위도·경도 / 면적 / 인접 지역) + 기후대·지형 1줄 요약</li>
+            <li>우측: 쟁점 주제도(thematic map) 1점 — 단계구분도 · 점밀도도 · 흐름도 등</li>
+            <li>"어디에 / 얼마나 / 어떤 패턴으로" 분포하는지 1~2문장 해석</li>
+            <li>데이터 출처와 연도 명시 (World Bank, UN, FAO, OWID 등)</li>
+          </ul>
+          <div class="tip"><strong>채점 직결</strong> &nbsp;[공간 데이터 및 통계 기반 분석] 5점 항목과 직접 연결됩니다. 단순 서술이 아니라 <b>패턴을 도출</b>해야 만점.</div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">04</span>통계</div>
+        <div class="slide-content">
+          <h3>통계로 본 지역 특징</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>핵심 지표 그래프 2~3개 (시계열 또는 국가 간 비교)</li>
+            <li>지표 예시: 1인당 GDP · CO₂ 배출량 · HDI · 지니계수 · 기대수명 · 식량 자급률</li>
+            <li>가장 두드러지는 수치 1개를 강조 (예: "○○국 농업 비중 47%, OECD 평균의 9배")</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">05</span>산업+인구</div>
+        <div class="slide-content">
+          <h3>산업 구조와 인구 특성</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>좌측: 1·2·3차 산업 비중 (도넛/바 차트) + 주력 수출품과 무역 상대국</li>
+            <li>우측: 인구 피라미드 또는 인구 변천 단계 + 도시화율 / 이주 흐름</li>
+            <li>종교·언어·민족 구성이 쟁점과 관련된 경우 1줄 추가</li>
+            <li>"이 산업·인구 구조가 쟁점과 어떻게 연결되는가" 한 줄</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">06</span>사회문제</div>
+        <div class="slide-content">
+          <h3>지역 사회문제 — 쟁점의 표면</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>대표적 사회문제 2~3개를 통계와 함께 제시</li>
+            <li>예: 청년 실업률 · 식량 자급률 · 환경 난민 수 · 빈곤율</li>
+            <li>"앞 슬라이드의 산업·인구 구조가 어떻게 이 문제로 이어지는가" 명시</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">07</span>원인 ①</div>
+        <div class="slide-content">
+          <h3>원인 분석 — 자연·지리적 요인</h3>
+          <span class="role deep">심화</span>
+          <ul>
+            <li>기후대 · 지형 · 자원 분포가 쟁점에 미친 영향을 <b>지리 개념</b>으로 설명</li>
+            <li>활용 개념 예: 대기 대순환 · 강수 패턴 · 위치 지대(latitudinal zonation) · 해양성/대륙성 · 판 구조와 자원</li>
+            <li>지도/모식도 1점으로 시각화</li>
+          </ul>
+          <div class="tip"><strong>심화 포인트</strong> &nbsp;수능 개념을 글로벌 이슈에 직접 적용해 보이는 슬라이드. 학종 자료로 가장 가치 있는 부분.</div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">08</span>원인 ②</div>
+        <div class="slide-content">
+          <h3>원인 분석 — 사회·경제·역사적 요인</h3>
+          <span class="role deep">심화</span>
+          <ul>
+            <li>식민 지배 · 글로벌 공급망 · 경제 블록 · 자원 의존 등 <b>구조적 요인</b></li>
+            <li>활용 개념 예: 중심-주변 이론 · 자원의 저주 · 지역 경제 통합 · 분쟁광물</li>
+            <li>인용 자료 1건 이상 (UN 보고서, 학술 자료, 신뢰 가능한 언론)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">09</span>해결방안</div>
+        <div class="slide-content">
+          <h3>국제 사회 대응 + 지리적 관점의 제안</h3>
+          <span class="role deep">심화</span>
+          <ul>
+            <li>상단: 관련 국제기구·협약·경제 블록의 대응 1~2건 (예: UN SDGs, 파리협정, ECOWAS, ASEAN) — 성과와 한계 한 줄씩</li>
+            <li>하단: 3단계 제안 — 국제적 / 국가적 / 개인·시민 차원</li>
+            <li>각 제안에 <b>지리적 근거</b> 명시 (왜 이 지역에서 이 방법인가)</li>
+            <li>실현 가능성 또는 예상 효과를 통계로 뒷받침</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">10</span>기출연계</div>
+        <div class="slide-content">
+          <h3>이 지역, 수능에서는 어떻게 다뤄지는가</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>해당 지역(또는 유사 지역)을 다룬 <b>수능·평가원·교육청 기출 문항 1개</b> 캡처 또는 재구성</li>
+            <li>출처 명시: "○○학년도 수능 / ○월 평가원 / 지문 자료 ○번"</li>
+            <li>문항 핵심 자료(지도·통계)와 발표 내용의 <b>공통 개념</b> 1~2개 표시</li>
+            <li>정답 풀이 핵심 1~2줄 + "발표에서 다룬 ○○ 개념이 이렇게 출제된다" 연결</li>
+          </ul>
+          <div class="tip"><strong>일석이조</strong> &nbsp;수능 대비 효과 + 학종에서 "수능 개념을 실제 문항과 연결한 학습 태도"로 평가받는 슬라이드. 발표 청중에게도 가장 실용적인 부분.</div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">11</span>결론</div>
+        <div class="slide-content">
+          <h3>결론과 세계시민으로서의 시사점</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li>탐구 질문에 대한 답을 1~2문장으로 응답</li>
+            <li>이 지역 쟁점이 한국·우리 일상과 어떻게 연결되는가</li>
+            <li><b>두 발표자가 각자 자신의 시사점을 한 문장씩 슬라이드에 명시</b> (이름과 함께 표기)</li>
+          </ul>
+          <div class="tip"><strong>중요</strong> &nbsp;시사점은 둘이 하나로 합쳐 쓰지 않습니다. 같은 자료를 봐도 사람마다 다른 가치 판단을 할 수 있고, <b>각자의 사고가 학생부 기록에 반영되는 핵심 자료</b>가 됩니다. 한 명만 쓰지 않도록 주의하세요.</div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <div class="slide-num"><span class="big">12</span>Q&A</div>
+        <div class="slide-content">
+          <h3>토론 거리 + 참고 문헌</h3>
+          <span class="role">공통</span>
+          <ul>
+            <li><b>두 발표자가 각자 1개씩, 총 2개의 토론 질문을 슬라이드에 명시</b> (질문 옆에 발표자 이름 표기)</li>
+            <li>질문은 단순 사실 확인이 아닌 <b>해석·평가형</b>으로 구성</li>
+            <li>참고 자료 5건 이상 + 이미지·통계 출처 일괄 정리</li>
+          </ul>
+          <div class="tip"><strong>준비 사항</strong> &nbsp;본인이 던진 질문에 대해 <b>자신의 생각을 짧게 답변할 수 있도록 준비</b>합니다. 답변용 슬라이드는 따로 만들 필요 없이, 청중 답변 후 본인의 입장을 즉석에서 1~2문장으로 제시하면 됩니다. 토론 시간이 길지 않으므로 간결한 답변이 핵심입니다.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. 학생부 차별화 -->
+  <section id="roles">
+    <div class="section-num">05 / 차별화</div>
+    <h2 class="section-title">팀 안에서의 역할 분담</h2>
+    <div class="diff-box">
+      <h3>같은 팀, 다른 깊이 — 학생부 전략 차별화</h3>
+      <p>
+        2인 1조이지만 학생부 비중이 다를 수 있고, 두 명 모두 학생부 비중이 높은 경우도 있습니다.
+        팀 구성에 따라 아래 <b>두 가지 모델</b>을 참고해 역할을 분담하세요.
+        <b>역할 분담은 권장 가이드일 뿐, 반드시 페이지를 나누어야 하는 것은 아닙니다.</b>
+        팀의 상황에 맞게 조정하되, 누가 어떤 부분에 더 기여했는지는 표지 슬라이드에 명시합니다.
+      </p>
+
+      <div class="version-tag">VERSION A · 비대칭형 (학생부 중요 1명 + 비중 낮은 1명)</div>
+      <div class="diff-grid">
+        <div class="diff-card">
+          <h4>TYPE A1 · 학생부 비중 ↑</h4>
+          <div class="label">심화 담당</div>
+          <ul>
+            <li>심화 슬라이드(원인 ①·② / 해결방안) 주도</li>
+            <li>지리 개념 적용과 자료 인용 중심</li>
+            <li>분석·해결 파트 직접 발표</li>
+          </ul>
+        </div>
+        <div class="diff-card">
+          <h4>TYPE A2 · 학생부 비중 ↓</h4>
+          <div class="label">기본 담당</div>
+          <ul>
+            <li>기본 지리정보 조사 (위치·통계·산업·인구)</li>
+            <li>기출 문항 슬라이드 담당</li>
+            <li>표지·도입·결론 등 공통 페이지 협업</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="version-tag">VERSION B · 대칭형 (학생부 중요 2명)</div>
+      <p class="version-note">
+        두 명이 모두 학생부 중요 학생인 경우, 두 명이 <b>"원인 분석"</b> 파트를 나누고,
+        <b>"해결 방안"</b> 파트를 함께 제시하는 것을 권장합니다.
+        <b>다만 페이지를 반드시 나눌 필요는 없으며, 모든 슬라이드를 함께 작업해도 됩니다.</b>
+        중요한 것은 발표와 자기 정리 양식에서 각자의 사고가 구분되어 드러나는 것입니다.
+      </p>
+      <div class="diff-grid">
+        <div class="diff-card">
+          <h4>TYPE B1 · 원인 진단 라인</h4>
+          <div class="label">심화 담당 ①</div>
+          <ul>
+            <li>자연·지리 원인과 사회·경제 원인 분석</li>
+            <li>지리 개념의 정확한 적용 주도</li>
+            <li>"왜 이 쟁점이 발생하는가"의 답변자</li>
+          </ul>
+        </div>
+        <div class="diff-card">
+          <h4>TYPE B2 · 해결 설계 라인</h4>
+          <div class="label">심화 담당 ②</div>
+          <ul>
+            <li>해결방안 설계 + 기출 문항 연계 분석</li>
+            <li>3단계 제안의 지리적 근거 설계</li>
+            <li>"그래서 무엇을 해야 하는가"의 답변자</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.5 자기 정리 -->
+  <section id="record">
+    <div class="section-num">05+ / 학생부</div>
+    <h2 class="section-title">발표 직후 자기 정리</h2>
+    <p class="section-desc">
+      별도의 추가 보고서는 없습니다. 발표가 끝난 직후 아래 양식 1장만 작성해 제출하면,
+      이 내용을 바탕으로 본인의 학생부 종합전형 자료(세특)가 작성됩니다.
+      분량 부담은 적지만, <b>여기에 적은 사고 과정이 그대로 학생부의 깊이가 됩니다.</b>
+    </p>
+
+    <!-- 사정관이 보는 3가지 -->
+    <div class="record-principle">
+      <h3>좋은 학생부 기록은 어떻게 만들어지는가</h3>
+      <div class="principle-grid">
+        <div class="principle-card">
+          <div class="principle-num">01</div>
+          <div class="principle-label">무엇을 했는가</div>
+          <div class="principle-desc">활동의 사실 — 지역·쟁점·역할이 구체적으로 적시</div>
+        </div>
+        <div class="principle-card">
+          <div class="principle-num">02</div>
+          <div class="principle-label">어떻게 사고했는가</div>
+          <div class="principle-desc">과정의 깊이 — <b>지리 개념명 + 본인의 고유한 해석</b></div>
+        </div>
+        <div class="principle-card">
+          <div class="principle-num">03</div>
+          <div class="principle-label">무엇이 달라졌는가</div>
+          <div class="principle-desc">성장과 후속 — 새 의문·후속 탐구 의지·태도 변화</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 자기 정리 양식 -->
+    <h3 class="sub-title">자기 정리 양식 (발표 직후 5분 작성)</h3>
+    <p class="sub-desc">
+      발표가 끝난 직후 기억이 생생할 때 작성하세요. 분량 부담 없이 각 칸에 1~3문장 정도면 충분합니다.
+      <b>특히 ②번 "내가 도출한 고유한 해석"이 가장 중요한 칸입니다.</b>
+      자료가 그냥 보여주는 사실이 아니라, 내가 자료를 조합해서 새로 본 것을 적으세요.
+    </p>
+
+    <div class="record-form">
+      <div class="form-row">
+        <div class="form-label">학번 / 이름 / 담당 버전·라인</div>
+        <div class="form-input">예: 305-XX 홍길동 / Version B · B1 (원인 진단)</div>
+      </div>
+      <div class="form-row">
+        <div class="form-label">탐구 지역과 쟁점</div>
+        <div class="form-input">예: 인도네시아 / 팜유 산업과 열대우림 파괴</div>
+      </div>
+      <div class="form-row form-row-tall">
+        <div class="form-label">
+          <span class="form-num">①</span>
+          내가 적용한 지리 개념 (구체적 명칭으로 2~3개)
+        </div>
+        <div class="form-input">예: 적도 수렴대(ITCZ), 중심-주변 이론, 단일 작물 의존도</div>
+      </div>
+      <div class="form-row form-row-tall">
+        <div class="form-label">
+          <span class="form-num">②</span>
+          내가 자료에서 도출한 고유한 해석 한 줄<br>
+          <span class="form-hint">(자료가 그냥 보여주는 게 아니라, 내가 조합해서 새로 본 것)</span>
+        </div>
+        <div class="form-input">예: "팜유 수출 증가율과 산림 손실률이 1년의 시차를 두고 동조한다"</div>
+      </div>
+      <div class="form-row form-row-tall">
+        <div class="form-label">
+          <span class="form-num">③</span>
+          내가 사용한 자료의 출처와 그것을 선택한 이유
+        </div>
+        <div class="form-input">예: NASA EOSDIS 산림 손실 데이터 / 격자 단위라 행정 경계의 한계를 넘어 분포 패턴을 볼 수 있어 선택</div>
+      </div>
+      <div class="form-row form-row-tall">
+        <div class="form-label">
+          <span class="form-num">④</span>
+          질의응답에서 받았던 가장 어려웠던 질문과 내 답변
+        </div>
+        <div class="form-input">예: "RSPO 인증이 왜 한계가 있는가" → 인증 비용의 소농 전가 구조라고 답변</div>
+      </div>
+      <div class="form-row form-row-tall">
+        <div class="form-label">
+          <span class="form-num">⑤</span>
+          이 탐구를 통해 새로 생긴 의문 또는 후속 탐구하고 싶은 것
+        </div>
+        <div class="form-input">예: 동남아 다른 1차산품(코코아·고무)의 유사 구조 비교 / 한국의 식용유 수입 구조와의 연결</div>
+      </div>
+      <div class="form-row form-row-tall">
+        <div class="form-label">
+          <span class="form-num">⑥</span>
+          탐구 전과 후, 내 사고에서 달라진 점 한 가지
+        </div>
+        <div class="form-input">예: 환경 문제를 단순한 도덕 이슈가 아니라 글로벌 산업 구조의 산물로 보게 됨</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 채점 -->
+  <section id="rubric">
+    <div class="section-num">06 / 채점</div>
+    <h2 class="section-title">평가 요소별 배점</h2>
+    <table class="rubric">
+      <thead>
+        <tr>
+          <th>평가 요소</th>
+          <th>핵심 확인 사항</th>
+          <th>배점</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="area">공간 데이터 및 통계 기반 분석</td>
+          <td>주제도 + 통계 자료로 지역적 분포·패턴을 정확하게 도출했는가</td>
+          <td class="score">5</td>
+        </tr>
+        <tr>
+          <td class="area">원인 분석 및 지리 개념 적용</td>
+          <td>지리 개념을 정확히 적용해 다각적으로 원인을 분석했는가</td>
+          <td class="score">5</td>
+        </tr>
+        <tr>
+          <td class="area">탐구 자료 구성 및 시각화</td>
+          <td>지도·통계·그래프 시각화가 명확하고 체계적인가</td>
+          <td class="score">5</td>
+        </tr>
+        <tr>
+          <td class="area">설득력 있는 논술 구성</td>
+          <td>주장–근거–해석의 논리 구조가 분명하고 설득력 있는가</td>
+          <td class="score">5</td>
+        </tr>
+        <tr>
+          <td class="area">질의 과정 참여와 발표</td>
+          <td>발표가 논리적이며 질문/답변에 적극 참여했는가</td>
+          <td class="score">5</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 7. 체크리스트 -->
+  <section id="check">
+    <div class="section-num">07 / 점검</div>
+    <h2 class="section-title">제출 전 최종 체크리스트</h2>
+    <div class="checklist">
+      <h3>아래 항목을 모두 만족하는지 확인 후 제출하세요.</h3>
+      <ul>
+        <li>표지에 지역 · 쟁점 · 2인 이름과 역할이 명시되어 있는가</li>
+        <li>주제도 1점 이상이 포함되어 있는가</li>
+        <li>통계 그래프가 2개 이상 포함되어 있는가</li>
+        <li>모든 자료에 출처(기관·연도)가 표기되어 있는가</li>
+        <li>지리 개념이 최소 2개 이상 명시적으로 적용되었는가</li>
+        <li>결론 슬라이드에 두 발표자가 각자의 시사점을 명시했는가</li>
+        <li>기출 문항 슬라이드에 출처(○○학년도/평가원)가 명시되어 있는가</li>
+        <li>토론 질문이 2개(1인 1개씩) 준비되어 있고, 본인 답변도 준비했는가</li>
+        <li>발표 시간 12분 이내로 리허설을 마쳤는가</li>
+        <li>참고 문헌이 5건 이상 정리되어 있는가</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="footer">
+    동탄국제고등학교 · 세계지리 · 담당교사 허정원 T<br>
+    <span style="opacity: 0.6;">DONGTAN INTERNATIONAL HIGH SCHOOL · STUDENT EDITION</span>
+  </div>
+
+</div>
+
+<script>
+  // TOC 활성 섹션 자동 하이라이트
+  (function() {
+    const tocLinks = document.querySelectorAll('.toc-list a');
+    const sections = Array.from(tocLinks).map(link => {
+      const id = link.getAttribute('href').slice(1);
+      return { link, section: document.getElementById(id) };
+    }).filter(item => item.section);
+
+    function updateActive() {
+      const scrollY = window.scrollY + 100;
+      let active = sections[0];
+      for (const item of sections) {
+        if (item.section.offsetTop <= scrollY) {
+          active = item;
+        } else {
+          break;
+        }
+      }
+      tocLinks.forEach(l => l.classList.remove('active'));
+      if (active) active.link.classList.add('active');
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          updateActive();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+    updateActive();
+  })();
+</script>
+
+</body>
+</html>
